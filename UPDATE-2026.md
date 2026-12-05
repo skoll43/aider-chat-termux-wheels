@@ -100,9 +100,10 @@ Only step left for you: API keys (`~/.aider.model.settings.yml`, `~/.aider.model
 
 ---
 
-## ☕ Support
+## life support
 
-If this saved you hours of compilation, consider buying me a coffee:
+"Sponsor 50% of my weekly calories, 100% of my folate, 86% of my thiamine, and 77% of my iron for $5."
+(Powered by 2.5 kg of Chilean hallullas (300g a day) not a $5 cup of foam.)
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/Lukl)
 
